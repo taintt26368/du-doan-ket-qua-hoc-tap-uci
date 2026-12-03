@@ -1,0 +1,12 @@
+[theme]
+base = "light"
+primaryColor = "#472879"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3EFF8"
+textColor = "#22202A"
+borderColor = "#D9D1E2"
+showWidgetBorder = true
+font = "'Times New Roman', serif"
+
+[browser]
+gatherUsageStats = false
